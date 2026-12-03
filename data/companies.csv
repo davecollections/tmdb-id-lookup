@@ -269191,7 +269191,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321039,Odds,1,,,,https://www.themoviedb.org/company/321039
 321040,ici Hauts-de-France,1,,FR,,https://www.themoviedb.org/company/321040
 321041,Gallissas Theaterverlag,0,,,,https://www.themoviedb.org/company/321041
-321042,Disney XD,0,,,,https://www.themoviedb.org/company/321042
 321043,Backronym Films,1,,,,https://www.themoviedb.org/company/321043
 321044,Alarcom,1,,,,https://www.themoviedb.org/company/321044
 321045,Twenty Minute Productions,1,,,,https://www.themoviedb.org/company/321045
@@ -269406,7 +269405,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321259,Praia Lenta Films,1,,,,https://www.themoviedb.org/company/321259
 321260,Provocagent,1,,,,https://www.themoviedb.org/company/321260
 321261,Ganesha Entertainment,1,,,,https://www.themoviedb.org/company/321261
-321262,Babydoll Music,2,,US,,https://www.themoviedb.org/company/321262
 321263,Voyeur Vérité,1,,US,,https://www.themoviedb.org/company/321263
 321264,DyksTV,1,,,,https://www.themoviedb.org/company/321264
 321265,Human Frame Films,0,,,,https://www.themoviedb.org/company/321265
@@ -269712,7 +269710,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321567,MNC Movies,1,,,,https://www.themoviedb.org/company/321567
 321568,Scream Dreams Media Pvt. Ltd.,0,,IN,,https://www.themoviedb.org/company/321568
 321569,EdenpendentMovie,1,,,,https://www.themoviedb.org/company/321569
-321570,The DJCU,1,,,,https://www.themoviedb.org/company/321570
 321571,Geearajay Combines,0,,,,https://www.themoviedb.org/company/321571
 321572,Ky Studios,0,,,,https://www.themoviedb.org/company/321572
 321573,Matiate Productions,1,,,,https://www.themoviedb.org/company/321573
@@ -269783,12 +269780,9 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321640,Witchcraft Films,1,,,,https://www.themoviedb.org/company/321640
 321641,Lonely Slender Productions,0,,,,https://www.themoviedb.org/company/321641
 321642,Dotink Cinema,1,,NL,,https://www.themoviedb.org/company/321642
-321643,Academy of Creative Arts,1,,,,https://www.themoviedb.org/company/321643
 321644,Cult of Judas Productions,1,,,,https://www.themoviedb.org/company/321644
 321645,Random Acts,0,,US,,https://www.themoviedb.org/company/321645
 321646,Thousand Voices,0,,US,,https://www.themoviedb.org/company/321646
-321647,Rockstar Fan Films,1,,,,https://www.themoviedb.org/company/321647
-321648,Crash Into Action Productions,1,,,,https://www.themoviedb.org/company/321648
 321649,Wouk/Ware Productions,1,,,,https://www.themoviedb.org/company/321649
 321650,Independent Pictures Sdn Bhd,0,,,,https://www.themoviedb.org/company/321650
 321651,E.C.O. Films,1,"Austin, Texas",US,,https://www.themoviedb.org/company/321651
@@ -269919,12 +269913,12 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321776,Éiru Films,1,Galway,IE,,https://www.themoviedb.org/company/321776
 321777,Uglyfilms,1,,,,https://www.themoviedb.org/company/321777
 321778,Welcome to Hawaii Productions,1,"London, England",GB,,https://www.themoviedb.org/company/321778
-321779,Entertainment Integrity,1,"London, England",GB,https://www.entertainmentintegrity.com/,https://www.themoviedb.org/company/321779
+321779,Entertainment Integrity,1,"London, England",GB,,https://www.themoviedb.org/company/321779
 321780,Cut Snake Productions,1,"London, England",GB,,https://www.themoviedb.org/company/321780
-321781,Fresh Prod,1,Nyon,CH,https://freshprod.com/,https://www.themoviedb.org/company/321781
+321781,Fresh Prod,1,Nyon,CH,,https://www.themoviedb.org/company/321781
 321782,花颜映画,0,,CN,,https://www.themoviedb.org/company/321782
 321783,Fubon Cultural and Educational Foundation,1,,,,https://www.themoviedb.org/company/321783
-321784,KAÏO FILM,1,Berlin,DE,https://www.kaiofilm.com/,https://www.themoviedb.org/company/321784
+321784,KAÏO FILM,1,Berlin,DE,,https://www.themoviedb.org/company/321784
 321785,Mega Moe Film Production,0,,,,https://www.themoviedb.org/company/321785
 321786,BBC studios,1,,DK,,https://www.themoviedb.org/company/321786
 321787,Mass Koncept,0,Kraków,PL,,https://www.themoviedb.org/company/321787
@@ -269956,7 +269950,7 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321815,Writing Flair Works,0,,,,https://www.themoviedb.org/company/321815
 321816,Paid Vacation,0,,,,https://www.themoviedb.org/company/321816
 321817,24 Mile Productions,1,,,,https://www.themoviedb.org/company/321817
-321818,Stone Visuals,2,,GB,https://stonevisuals.co.uk/,https://www.themoviedb.org/company/321818
+321818,Stone Visuals,2,,GB,,https://www.themoviedb.org/company/321818
 321819,Mindset Films NY,1,,,,https://www.themoviedb.org/company/321819
 321820,BAKGATOR AB,0,,,,https://www.themoviedb.org/company/321820
 321821,Angoya Film,1,,AZ,,https://www.themoviedb.org/company/321821
@@ -270024,8 +270018,8 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321883,الهيئة العامة للإذاعة والتلفزيون السورية,0,,,,https://www.themoviedb.org/company/321883
 321884,Sea Around Us,1,,,,https://www.themoviedb.org/company/321884
 321885,Rezistor Films,1,,,,https://www.themoviedb.org/company/321885
-321886,Tokusatsu Research Institute,2,"Oizumigakuen, Nerima, Tokyo, Japan",JP,https://tokusatsu.co.jp,https://www.themoviedb.org/company/321886
-321887,Karasinek Film & Post Prodüksiyon,1,"Beşiktaş, İstanbul, Turkey",TR,https://karasinek.com.tr,https://www.themoviedb.org/company/321887
+321886,Tokusatsu Research Institute,2,"Oizumigakuen, Nerima, Tokyo, Japan",JP,,https://www.themoviedb.org/company/321886
+321887,Karasinek Film & Post Prodüksiyon,1,"Beşiktaş, İstanbul, Turkey",TR,,https://www.themoviedb.org/company/321887
 321888,PT Rana Artha Mulia Film,1,,,,https://www.themoviedb.org/company/321888
 321889,广东永星荟传媒,1,,,,https://www.themoviedb.org/company/321889
 321890,香港永星娱乐国际,1,,,,https://www.themoviedb.org/company/321890
@@ -270033,3 +270027,197 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 321892,Sun Film Entertainment,1,,,,https://www.themoviedb.org/company/321892
 321893,Lietkino,1,,,,https://www.themoviedb.org/company/321893
 321894,即梦AI,0,,,,https://www.themoviedb.org/company/321894
+321895,Bright Sun Media,0,,,,https://www.themoviedb.org/company/321895
+321896,TILT,2,,,,https://www.themoviedb.org/company/321896
+321897,BLUE RIGHTS,0,,,,https://www.themoviedb.org/company/321897
+321898,GPlus Production,0,Kraków,PL,https://gplusproduction.pl/,https://www.themoviedb.org/company/321898
+321899,Magnetik Pictures,1,,ID,,https://www.themoviedb.org/company/321899
+321900,UBS Gold,1,,ID,,https://www.themoviedb.org/company/321900
+321901,Saly Entertainment,1,,ID,,https://www.themoviedb.org/company/321901
+321902,Martini Shot Studio,1,,ID,,https://www.themoviedb.org/company/321902
+321903,ConceptLab,0,,PL,,https://www.themoviedb.org/company/321903
+321904,Fireflag Films,1,,,,https://www.themoviedb.org/company/321904
+321905,Superfiksi,1,,,,https://www.themoviedb.org/company/321905
+321906,Panchavaktra Pictures,1,,IN,,https://www.themoviedb.org/company/321906
+321907,Rukvina Studios,1,,IN,,https://www.themoviedb.org/company/321907
+321908,Buat Apa Mudah Films,1,,,,https://www.themoviedb.org/company/321908
+321909,Royal 3ntertainment,1,,,,https://www.themoviedb.org/company/321909
+321910,Prodi Televisi & Film ISBI Bandung,1,,,,https://www.themoviedb.org/company/321910
+321911,Etanan Films,1,,,,https://www.themoviedb.org/company/321911
+321912,Hugo Alberto Alonso Hernández,1,,,,https://www.themoviedb.org/company/321912
+321913,Alliance Française Européenne,1,,,,https://www.themoviedb.org/company/321913
+321914,Lorenzo Rizza,1,,,,https://www.themoviedb.org/company/321914
+321915,WBP,1,,,,https://www.themoviedb.org/company/321915
+321916,PT Jonastra Film,1,,,,https://www.themoviedb.org/company/321916
+321917,Tribal Eye Productions,1,,,,https://www.themoviedb.org/company/321917
+321918,David Lynch Theater,1,,,,https://www.themoviedb.org/company/321918
+321919,Momonsters Filma,1,,,,https://www.themoviedb.org/company/321919
+321920,Shortrift Studios,1,,,,https://www.themoviedb.org/company/321920
+321921,PowerShotz Productions,0,,,,https://www.themoviedb.org/company/321921
+321922,朵粒猫,0,,CN,,https://www.themoviedb.org/company/321922
+321923,Sephra Films,1,,,,https://www.themoviedb.org/company/321923
+321924,シネマ健康会,0,,,,https://www.themoviedb.org/company/321924
+321925,シネマ健康会,0,,,,https://www.themoviedb.org/company/321925
+321926,Fasad,1,,,,https://www.themoviedb.org/company/321926
+321927,Inquetus Studio,1,,,,https://www.themoviedb.org/company/321927
+321928,Proyecto Saladita A.C,1,,,,https://www.themoviedb.org/company/321928
+321929,People of Chatila,1,,,,https://www.themoviedb.org/company/321929
+321930,TOSHIBA DIGITAL FRONTIERS,0,,JP,,https://www.themoviedb.org/company/321930
+321931,The Needle Drop,0,,US,https://theneedledrop.com/,https://www.themoviedb.org/company/321931
+321932,Talkhouse,0,,US,https://talkhouse.com/,https://www.themoviedb.org/company/321932
+321933,Inisiatif Seni Kreatif,0,,,,https://www.themoviedb.org/company/321933
+321934,QAZ Originals,0,,,,https://www.themoviedb.org/company/321934
+321935,National Association of the Deaf,1,,,,https://www.themoviedb.org/company/321935
+321936,The Media Hustler Sdn Bhd,0,,,,https://www.themoviedb.org/company/321936
+321937,"Кинокомпания ""Эстафета""",1,,,,https://www.themoviedb.org/company/321937
+321938,Tarántula la película,1,,ES,,https://www.themoviedb.org/company/321938
+321939,Les Mains Sales,0,Lille,FR,http://lesmainssales.fr,https://www.themoviedb.org/company/321939
+321940,MonCoeurBalance,0,,,,https://www.themoviedb.org/company/321940
+321941,The Hindu,1,,IN,,https://www.themoviedb.org/company/321941
+321942,Studio ABM,1,Wrocław,PL,https://studioabm.com.pl/,https://www.themoviedb.org/company/321942
+321943,Expedition Studios,1,,,,https://www.themoviedb.org/company/321943
+321944,Creactivity Production,1,,,,https://www.themoviedb.org/company/321944
+321945,Riken Eiga,1,,JP,,https://www.themoviedb.org/company/321945
+321946,日活文化映画部,1,,,,https://www.themoviedb.org/company/321946
+321947,Most Wanted Studio,1,,ES,https://mostwantedstudio.com,https://www.themoviedb.org/company/321947
+321948,Rebecca Stafford Productions,1,,,,https://www.themoviedb.org/company/321948
+321949,Diamond Dot Western Pictures,1,,,,https://www.themoviedb.org/company/321949
+321950,Punchcard Pictures,2,"Atlanta, Georgia",US,http://www.punchcard.pictures,https://www.themoviedb.org/company/321950
+321951,"Shinchang Enterprise Co., Ltd.",1,,,,https://www.themoviedb.org/company/321951
+321952,One Tree Entertainment,1,,,,https://www.themoviedb.org/company/321952
+321953,Pilates Anytime,0,,,,https://www.themoviedb.org/company/321953
+321954,Viihde-Kuva,1,,,,https://www.themoviedb.org/company/321954
+321955,bockstal.de,1,,,,https://www.themoviedb.org/company/321955
+321956,Bachlow Productions,1,,,,https://www.themoviedb.org/company/321956
+321957,Into the Pitch,0,,,,https://www.themoviedb.org/company/321957
+321958,The Wednesday Film Club,0,,,,https://www.themoviedb.org/company/321958
+321959,"Namhwa Enterprise Co., Ltd.",1,,,,https://www.themoviedb.org/company/321959
+321960,Daniel Colón Films,0,,,,https://www.themoviedb.org/company/321960
+321961,CLCF Production,0,,,,https://www.themoviedb.org/company/321961
+321962,CinéJiCé,1,,,,https://www.themoviedb.org/company/321962
+321963,Terraza Producciones,0,,,,https://www.themoviedb.org/company/321963
+321964,Iris Film,1,,FO,http://www.iris.fo,https://www.themoviedb.org/company/321964
+321965,Raclip,1,,FO,https://raclip.fo,https://www.themoviedb.org/company/321965
+321966,Astroidio,0,,,,https://www.themoviedb.org/company/321966
+321967,Camalote,1,,,,https://www.themoviedb.org/company/321967
+321968,Kinoteka,1,,HR,,https://www.themoviedb.org/company/321968
+321969,First Move Productions,1,,,,https://www.themoviedb.org/company/321969
+321970,Elephant Corridor Films,1,,IN,,https://www.themoviedb.org/company/321970
+321971,Better Together Films,1,,CA,,https://www.themoviedb.org/company/321971
+321972,Smooveoff Productions,1,,,,https://www.themoviedb.org/company/321972
+321973,Majikijela Productions,0,,,,https://www.themoviedb.org/company/321973
+321974,Hakawatifilm,1,,ES,,https://www.themoviedb.org/company/321974
+321975,Caballo Fuego,1,Buenos Aires,AR,https://vimeo.com/caballofuego,https://www.themoviedb.org/company/321975
+321976,Magnus Cine Prime,1,,,,https://www.themoviedb.org/company/321976
+321977,La Palomitera Producciones,0,,,,https://www.themoviedb.org/company/321977
+321978,La Cocina Films,0,,,,https://www.themoviedb.org/company/321978
+321979,Jábega Producciones,0,,,,https://www.themoviedb.org/company/321979
+321980,Bayside Studio,1,,,,https://www.themoviedb.org/company/321980
+321981,التلفزيون العراقي,0,,,,https://www.themoviedb.org/company/321981
+321982,Truly Good,1,,,,https://www.themoviedb.org/company/321982
+321983,Souza Lima Produções Cinematográficas,1,,,,https://www.themoviedb.org/company/321983
+321984,N'2 Studio,0,,,,https://www.themoviedb.org/company/321984
+321985,Lunatopia Productions,1,,,,https://www.themoviedb.org/company/321985
+321986,Baylor Films,1,,,,https://www.themoviedb.org/company/321986
+321987,Goodrich Stories,1,,,,https://www.themoviedb.org/company/321987
+321988,Keya Morgan Productions,1,,,,https://www.themoviedb.org/company/321988
+321989,Horsefly Films,0,,,,https://www.themoviedb.org/company/321989
+321990,Wunderlust Film,0,,,,https://www.themoviedb.org/company/321990
+321991,CHROMA FILM & TV GMBH & CO. KG,0,,,,https://www.themoviedb.org/company/321991
+321992,Metropolis Entertainment,0,,,,https://www.themoviedb.org/company/321992
+321993,Bi Now Productions,0,,,,https://www.themoviedb.org/company/321993
+321994,Kinura,1,,,,https://www.themoviedb.org/company/321994
+321995,TP Film,2,,FO,https://tp.fo,https://www.themoviedb.org/company/321995
+321996,Tracktor Production,1,Inđija,RS,,https://www.themoviedb.org/company/321996
+321997,مؤسسة الفضل للإنتاج الفني والتوزيع,0,,,,https://www.themoviedb.org/company/321997
+321998,Breaking Wave Productions,1,Nicosia,CY,,https://www.themoviedb.org/company/321998
+321999,Department of Contemporary Culture,1,Nicosia,CY,https://www.gov.cy/culture-dcc/en/,https://www.themoviedb.org/company/321999
+322000,LTRL Productions,1,,,,https://www.themoviedb.org/company/322000
+322001,Fusee Media,1,Manila,PH,https://www.fusee.biz/,https://www.themoviedb.org/company/322001
+322002,New Spot Productions,1,,,,https://www.themoviedb.org/company/322002
+322003,"Aseong Film Co., Ltd.",1,,,,https://www.themoviedb.org/company/322003
+322004,Sinemasar Pictures,1,,,,https://www.themoviedb.org/company/322004
+322006,Phoenix Films,4,,ZA,,https://www.themoviedb.org/company/322006
+322007,Phoenix Films,1,,,,https://www.themoviedb.org/company/322007
+322008,Poculum,1,,,,https://www.themoviedb.org/company/322008
+322009,Antton Harri Productions,0,,,,https://www.themoviedb.org/company/322009
+322010,Teale Failla Productions,1,,,,https://www.themoviedb.org/company/322010
+322011,Sandra Grace Productions,1,,,,https://www.themoviedb.org/company/322011
+322012,Linder/Zinneman Productions,1,,,,https://www.themoviedb.org/company/322012
+322013,Eclectic,1,,,,https://www.themoviedb.org/company/322013
+322014,Armada Bumi Investama,1,,,,https://www.themoviedb.org/company/322014
+322015,DBM Video,0,,,,https://www.themoviedb.org/company/322015
+322016,Minimal Produkter,1,,,,https://www.themoviedb.org/company/322016
+322017,KM للإنتاج والتوزيع الفني,0,,,,https://www.themoviedb.org/company/322017
+322018,Кинокомпания АН-Продакшн,0,,,,https://www.themoviedb.org/company/322018
+322019,Elwick Media,1,,GB,,https://www.themoviedb.org/company/322019
+322020,Triple Green CineCapital,1,,SG,,https://www.themoviedb.org/company/322020
+322021,In Real Life Productions,0,,US,,https://www.themoviedb.org/company/322021
+322022,Ripple Flip,1,,,,https://www.themoviedb.org/company/322022
+322023,Margin Films (in association with),0,,,,https://www.themoviedb.org/company/322023
+322024,(in association with) Margin Films,1,,,,https://www.themoviedb.org/company/322024
+322025,Subversion Studios,1,,,https://subversionstudios.com/,https://www.themoviedb.org/company/322025
+322026,Ina Taiwan Film Production,1,,TW,,https://www.themoviedb.org/company/322026
+322027,Emancipate Production,1,,TW,,https://www.themoviedb.org/company/322027
+322028,Azhagar Pictures,1,,IN,,https://www.themoviedb.org/company/322028
+322029,Lee Studios,0,,,,https://www.themoviedb.org/company/322029
+322030,The New Project,1,,,,https://www.themoviedb.org/company/322030
+322031,Crushed Leaf Productions,1,,,,https://www.themoviedb.org/company/322031
+322032,Funko Animation Studios,0,,,,https://www.themoviedb.org/company/322032
+322033,Disney+,1,,,,https://www.themoviedb.org/company/322033
+322034,Exploited Productions,0,,,,https://www.themoviedb.org/company/322034
+322035,香港电视广播有限公司,0,,,,https://www.themoviedb.org/company/322035
+322036,مستقل,0,,,,https://www.themoviedb.org/company/322036
+322037,Nichiei Scientific Film Production,1,,,,https://www.themoviedb.org/company/322037
+322038,SRV SHORT FILM,0,,,,https://www.themoviedb.org/company/322038
+322039,SRV Short Film,4,,,,https://www.themoviedb.org/company/322039
+322040,Kosmos Films,0,,,,https://www.themoviedb.org/company/322040
+322041,GEM studios productions,0,,,,https://www.themoviedb.org/company/322041
+322042,The Gere Foundation,1,,,,https://www.themoviedb.org/company/322042
+322043,INNOCEAN Spain,1,,,,https://www.themoviedb.org/company/322043
+322044,Société de développement de la Baie-James,1,,,,https://www.themoviedb.org/company/322044
+322045,Bruno Martín,0,,ES,,https://www.themoviedb.org/company/322045
+322046,Far Seas Productions,1,,ES,,https://www.themoviedb.org/company/322046
+322047,Zone 34,1,,,,https://www.themoviedb.org/company/322047
+322048,Big Boys Don't Cry,0,,,,https://www.themoviedb.org/company/322048
+322049,Lisa Marie Stojčev,1,,,,https://www.themoviedb.org/company/322049
+322050,Les Mains Sales,0,,,,https://www.themoviedb.org/company/322050
+322051,Teatro Massimo di Palermo,1,,,,https://www.themoviedb.org/company/322051
+322052,Orchestra del Teatro Massimo,1,,,,https://www.themoviedb.org/company/322052
+322053,Corpo di ballo del Teatro Massimo,1,,,,https://www.themoviedb.org/company/322053
+322054,Showmax,1,,NL,,https://www.themoviedb.org/company/322054
+322055,Manifesta,1,,PL,,https://www.themoviedb.org/company/322055
+322056,Fundacja okoLoko,1,,PL,,https://www.themoviedb.org/company/322056
+322057,CDA Premium,1,Wrocław,PL,http://cda.pl,https://www.themoviedb.org/company/322057
+322058,Kancelaria Prawnicza Tobor i Mozdżeń,1,Katowice,PL,https://kancelariatobor.com/,https://www.themoviedb.org/company/322058
+322059,Chapter Studios,1,,,,https://www.themoviedb.org/company/322059
+322060,Nativo Producciones,1,,,,https://www.themoviedb.org/company/322060
+322061,NRS,2,,,,https://www.themoviedb.org/company/322061
+322062,286West,1,,GB,,https://www.themoviedb.org/company/322062
+322063,stuDIO BRANDO,0,,,,https://www.themoviedb.org/company/322063
+322064,Studio Brando,1,,,,https://www.themoviedb.org/company/322064
+322065,Final Cut Studios,0,,,,https://www.themoviedb.org/company/322065
+322066,National Geographic Deutschland,1,,,,https://www.themoviedb.org/company/322066
+322067,별미엔터테인먼트,1,,,,https://www.themoviedb.org/company/322067
+322068,Tedium Entertainment,1,,,,https://www.themoviedb.org/company/322068
+322069,Delight Creations,0,,,,https://www.themoviedb.org/company/322069
+322070,EFFE*D,0,,,,https://www.themoviedb.org/company/322070
+322071,A&E,0,,,,https://www.themoviedb.org/company/322071
+322072,MalasMalas Studios,0,,,,https://www.themoviedb.org/company/322072
+322073,TazaTaza Producciones,1,,,,https://www.themoviedb.org/company/322073
+322074,Sligo Productions,1,,,,https://www.themoviedb.org/company/322074
+322075,Baloise Session,0,,,,https://www.themoviedb.org/company/322075
+322076,Zentrix Productions,1,,,,https://www.themoviedb.org/company/322076
+322077,"Samyoung Film Co., Ltd.",1,,,,https://www.themoviedb.org/company/322077
+322078,Earl Grey & Scientifica Modos,0,,PL,,https://www.themoviedb.org/company/322078
+322079,birdland Sound Audio,0,,,,https://www.themoviedb.org/company/322079
+322080,Kizis ir Kvietkauskas Krutancuju Paveikslu Co.,1,,,,https://www.themoviedb.org/company/322080
+322081,The Other Producer,1,,,,https://www.themoviedb.org/company/322081
+322082,The Greater Manchester Production Fund,1,,,,https://www.themoviedb.org/company/322082
+322083,Les Films D'une Nuit D'ete,1,,,,https://www.themoviedb.org/company/322083
+322084,Company 29,1,,,,https://www.themoviedb.org/company/322084
+322085,FRAGMENTS Creative,1,,,,https://www.themoviedb.org/company/322085
+322086,Fraich'​ TOUCH,1,,,,https://www.themoviedb.org/company/322086
+322087,Fourchette Baskets,1,,,,https://www.themoviedb.org/company/322087
+322088,Simple Frame,1,,PL,,https://www.themoviedb.org/company/322088
+322089,Sam Warner Productions,1,,,,https://www.themoviedb.org/company/322089
