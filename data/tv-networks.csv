@@ -2768,7 +2768,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 5260,MotorTrend,2,,IT,,https://www.themoviedb.org/network/5260
 5263,Cartoon Monsoon,1,,,,https://www.themoviedb.org/network/5263
 5265,vLive,5,,,,https://www.themoviedb.org/network/5265
-5266,The Hub,2,,,,https://www.themoviedb.org/network/5266
 5270,24Kitchen,8,,PT,,https://www.themoviedb.org/network/5270
 5271,ΕΡΤ,9,"Αθήνα, Αγία Παρασκευή",GR,,https://www.themoviedb.org/network/5271
 5272,ERT1,0,,,,https://www.themoviedb.org/network/5272
@@ -5373,7 +5372,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 9278,Shudder,2,,CA,,https://www.themoviedb.org/network/9278
 9279,Cinexa Pictures,1,,,,https://www.themoviedb.org/network/9279
 9280,Mundoo,0,,MX,,https://www.themoviedb.org/network/9280
-9281,爱奇艺,1,,,,https://www.themoviedb.org/network/9281
 9282,dramabox,0,,,,https://www.themoviedb.org/network/9282
 9283,ShortChamp,1,,KR,,https://www.themoviedb.org/network/9283
 9284,CTV,0,,,,https://www.themoviedb.org/network/9284
@@ -5608,7 +5606,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 9561,Ideh Nama,1,,,,https://www.themoviedb.org/network/9561
 9562,Discovery,1,,IN,,https://www.themoviedb.org/network/9562
 9563,Meta,1,"Menlo Park, California, USA",US,,https://www.themoviedb.org/network/9563
-9565,History (PL),1,,,,https://www.themoviedb.org/network/9565
 9566,Nick Jr. Israel,1,,,,https://www.themoviedb.org/network/9566
 9569,WOW,1,,DE,,https://www.themoviedb.org/network/9569
 9570,MTV Brasil,36,"São Paulo, São Paulo, Brazil",BR,,https://www.themoviedb.org/network/9570
@@ -5726,7 +5723,6 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 9697,Roblox,1,"San Mateo, California, United States",US,,https://www.themoviedb.org/network/9697
 9698,Бибигон,1,"5th Yamskogo Polya Street, Moscow, Russia",RU,,https://www.themoviedb.org/network/9698
 9715,Strike.TV,1,,US,,https://www.themoviedb.org/network/9715
-9716,腾讯视频、优酷 、爱奇艺,0,,,,https://www.themoviedb.org/network/9716
 9717,腾讯视频,0,,,,https://www.themoviedb.org/network/9717
 9718,Trentino TV,1,,,,https://www.themoviedb.org/network/9718
 9720,Asianet Plus,1,,IN,,https://www.themoviedb.org/network/9720
@@ -5803,10 +5799,19 @@ id,name,titles_count,headquarters,origin_country,homepage,tmdb_url
 9805,neo von ARD und ZDF,0,,DE,,https://www.themoviedb.org/network/9805
 9806,info von ARD und ZDF,0,,DE,,https://www.themoviedb.org/network/9806
 9807,Sky Comedy (DE),1,,,,https://www.themoviedb.org/network/9807
-9808,ZOOM,0,,PL,https://zoomtv.pl/,https://www.themoviedb.org/network/9808
+9808,ZOOM,0,,PL,,https://www.themoviedb.org/network/9808
 9809,Jibek Joly TV,1,,,,https://www.themoviedb.org/network/9809
 9810,Silk Way TV,1,,,,https://www.themoviedb.org/network/9810
 9811,مجموعة رجا,1,,,,https://www.themoviedb.org/network/9811
 9812,الهيئة العامة للإذاعة والتلفزيون السورية,1,,,,https://www.themoviedb.org/network/9812
 9813,الرواد للإنتاج الفني,1,,,,https://www.themoviedb.org/network/9813
 9814,CBS Reality,3,,PL,,https://www.themoviedb.org/network/9814
+9815,Pilates Anytime,1,,,,https://www.themoviedb.org/network/9815
+9816,T-Rex,0,,,,https://www.themoviedb.org/network/9816
+9817,Urban Operas,15,,,,https://www.themoviedb.org/network/9817
+9818,Max,0,,,,https://www.themoviedb.org/network/9818
+9819,Max,1,,,,https://www.themoviedb.org/network/9819
+9820,Dedoo,1,,,,https://www.themoviedb.org/network/9820
+9821,Universal+,1,,BR,https://universalplus.com.br/,https://www.themoviedb.org/network/9821
+9822,红果,0,,,,https://www.themoviedb.org/network/9822
+9823,Vasco TV,1,,,,https://www.themoviedb.org/network/9823
