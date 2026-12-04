@@ -1,8 +1,8 @@
 {
-  "export_date": "12_03_2026",
-  "total_ids": 270379,
-  "target_fingerprint": "sha256:c0f4d4bd1eded00642d8cd1d7aeee9085d0aa875c9ba0caa4b3bb8d1539bdb0f",
-  "last_offset": 38625,
-  "last_limit": 19313,
-  "updated_at": "2026-12-03T12:04:14.030Z"
+  "export_date": "12_04_2026",
+  "total_ids": 270500,
+  "target_fingerprint": "sha256:88c8bdf376f9f8b0801fdff126f30c8fe41187b599b835cd5202d4ad74d3aea4",
+  "last_offset": 57964,
+  "last_limit": 19321,
+  "updated_at": "2026-12-04T19:23:34.000Z"
 }

@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "reservation_id": "47387473211-1-company-movie",
+  "reservation_sha256": "8033a0d4f73a55c9f4634217455eb9f0640f4fc2b75790b296977dfe0ca458cd",
+  "utc_date": "2026-12-04",
+  "planned_month": "2026-12",
+  "workflow": "Monthly TMDB Company Refresh",
+  "run_id": "47387473211",
+  "run_attempt": "1",
+  "job": "collect-company-movie",
+  "allocation_key": "collection",
+  "request_class": "company-movie",
+  "target_dimension": "company-movie",
+  "allowance": 55000,
+  "attempts_used": 38642,
+  "unused_allowance": 16358,
+  "first_attempt_at": "2026-12-04T17:29:49.192Z",
+  "last_attempt_at": "2026-12-04T19:23:33.074Z",
+  "by_host": {
+    "api.themoviedb.org": 38642,
+    "files.tmdb.org": 0
+  },
+  "by_status_or_outcome": {
+    "200": 38642
+  },
+  "retries": 0,
+  "month": "2026-12",
+  "dimension": "company-movie",
+  "target_fingerprint": "sha256:88c8bdf376f9f8b0801fdff126f30c8fe41187b599b835cd5202d4ad74d3aea4"
+}

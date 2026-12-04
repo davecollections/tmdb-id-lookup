@@ -1,56 +1,56 @@
 {
   "last_scan": {
     "mode": "collect",
-    "export_date": "12_03_2026",
-    "export_total_ids": 270379,
-    "offset": 38625,
-    "limit": 19313,
-    "actual_limit": 19313,
-    "checked": 19313,
-    "found": 19313,
+    "export_date": "12_04_2026",
+    "export_total_ids": 270500,
+    "offset": 57964,
+    "limit": 19321,
+    "actual_limit": 19321,
+    "checked": 19321,
+    "found": 19321,
     "missing": 0,
-    "total_cached": 270222,
+    "total_cached": 270422,
     "month": "2026-12",
-    "export_fingerprint": "sha256:c0f4d4bd1eded00642d8cd1d7aeee9085d0aa875c9ba0caa4b3bb8d1539bdb0f",
-    "slice_index": 2,
+    "export_fingerprint": "sha256:88c8bdf376f9f8b0801fdff126f30c8fe41187b599b835cd5202d4ad74d3aea4",
+    "slice_index": 3,
     "total_slices": 14,
-    "current_ids": 19313,
-    "base_current_requests": 38626,
+    "current_ids": 19321,
+    "base_current_requests": 38642,
     "max_reserved_requests": 55000,
     "results": {
-      "positive": 16863,
-      "zero": 2450,
+      "positive": 16773,
+      "zero": 2548,
       "failed": 0,
       "unavailable": 0
     },
     "requests": {
       "schema_version": 2,
-      "reservation_id": "47089132925-1-company-movie",
-      "reservation_sha256": "e325e73290f060914d77ea6ff08c13f2980a1b1dfba5ca729015daeb46cb5144",
-      "utc_date": "2026-12-03",
+      "reservation_id": "47387473211-1-company-movie",
+      "reservation_sha256": "8033a0d4f73a55c9f4634217455eb9f0640f4fc2b75790b296977dfe0ca458cd",
+      "utc_date": "2026-12-04",
       "planned_month": "2026-12",
       "workflow": "Monthly TMDB Company Refresh",
-      "run_id": "47089132925",
+      "run_id": "47387473211",
       "run_attempt": "1",
       "job": "collect-company-movie",
       "allocation_key": "collection",
       "request_class": "company-movie",
       "target_dimension": "company-movie",
       "allowance": 55000,
-      "attempts_used": 38626,
-      "unused_allowance": 16374,
-      "first_attempt_at": "2026-12-03T10:45:47.926Z",
-      "last_attempt_at": "2026-12-03T12:04:13.321Z",
+      "attempts_used": 38642,
+      "unused_allowance": 16358,
+      "first_attempt_at": "2026-12-04T17:29:49.192Z",
+      "last_attempt_at": "2026-12-04T19:23:33.074Z",
       "by_host": {
-        "api.themoviedb.org": 38626,
+        "api.themoviedb.org": 38642,
         "files.tmdb.org": 0
       },
       "by_status_or_outcome": {
-        "200": 38626
+        "200": 38642
       },
       "retries": 0
     },
-    "started_at": "2026-12-03T10:45:47.151Z",
-    "finished_at": "2026-12-03T12:04:14.035Z"
+    "started_at": "2026-12-04T17:29:48.309Z",
+    "finished_at": "2026-12-04T19:23:34.033Z"
   }
 }
