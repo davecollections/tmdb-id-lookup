@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "reservation_id": "47381572888-1-cache-repair",
+  "reservation_sha256": "ca317ad4cb4a15c2bd186b01cbec5c81b48551d522a77f4c95be911f6cdd6518",
+  "utc_date": "2026-12-04",
+  "planned_month": "2026-12",
+  "workflow": "Daily Capped Repair Cache From Audit",
+  "run_id": "47381572888",
+  "run_attempt": "1",
+  "job": "repair-company",
+  "allocation_key": "company_repair",
+  "request_class": "company-repair",
+  "target_dimension": "company-movie",
+  "allowance": 2000,
+  "attempts_used": 400,
+  "unused_allowance": 1600,
+  "first_attempt_at": "2026-12-04T16:57:23.675Z",
+  "last_attempt_at": "2026-12-04T16:58:33.821Z",
+  "by_host": {
+    "api.themoviedb.org": 400,
+    "files.tmdb.org": 0
+  },
+  "by_status_or_outcome": {
+    "200": 400
+  },
+  "retries": 0,
+  "month": "2026-12",
+  "dimension": "company-movie",
+  "target_fingerprint": "sha256:88c8bdf376f9f8b0801fdff126f30c8fe41187b599b835cd5202d4ad74d3aea4"
+}
