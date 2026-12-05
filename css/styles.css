@@ -2261,6 +2261,13 @@ details.nuvio-modal-section[open] {
 	line-height: 1.55;
 }
 
+.retirement-notice {
+	padding: 12px 16px;
+	border: 1px solid #344458;
+	border-radius: 10px;
+	background: #141c27;
+}
+
 .hero-help {
 	margin-bottom: 36px;
 }
