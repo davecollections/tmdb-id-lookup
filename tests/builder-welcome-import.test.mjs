@@ -90,12 +90,12 @@ function renderedIds(markup) {
 test("production welcome uses collection-focused startup copy and retains literal file-picker terms", () => {
 	const markup = render(createController());
 	for (const text of [
-		"Retired project",
+		"Unreleased preview",
 		"Dingo",
 		"Collection Builder",
 		"Built for Nuvio collections",
 		'href="https://www.kaptain.stream/"',
-		"To save a copy of your collection",
+		"Development on Dingo has ended.",
 		"Start a new collection",
 		"Open a clean workspace and build your Nuvio collection.",
 		"Create new collection",
@@ -637,7 +637,7 @@ test("branding metadata, README naming, and Pages markers are corrected narrowly
 	assert.equal(readme.includes("## TMDB Collection Builder"), false);
 	assert.equal(readme.includes("## Nuvio Collection Builder"), false);
 	assert.equal(readme.includes("development placeholder"), false);
-	assert.ok(readme.includes("retired preview"));
+	assert.ok(readme.includes("never shared with the community"));
 	const validator = read("scripts/validate-pages-site.mjs");
 	assert.ok(validator.includes('builderJavaScript.includes("Dingo\'s Collection Builder")'));
 	assert.ok(validator.includes('builderJavaScript.includes("data-builder-welcome")'));

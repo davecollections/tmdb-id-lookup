@@ -102,7 +102,7 @@ test("empty shell renders the product header, navigation, and start action", () 
 		"Dingo",
 		"Collection Builder",
 		"Built for Nuvio collections",
-		"Retired project",
+		"Unreleased preview",
 		"Back to builder home",
 		"Start your first collection",
 		"New collection",

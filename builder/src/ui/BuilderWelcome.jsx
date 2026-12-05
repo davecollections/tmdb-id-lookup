@@ -147,7 +147,7 @@ export function BuilderWelcome({ controller, state, onEnterWorkspace, onOpenNuvi
 			<header className="welcome-brand">
 				<img className="welcome-mark" src={builderMark} alt="" width="68" height="68" />
 				<div>
-					<p className="preview-label">Retired project</p>
+					<p className="preview-label">Unreleased preview</p>
 					<h1 className="builder-product-title">
 						<span>Dingo's</span>
 						<span>Collection Builder</span>
@@ -155,8 +155,7 @@ export function BuilderWelcome({ controller, state, onEnterWorkspace, onOpenNuvi
 					<p className="brand-subtitle">Built for Nuvio collections</p>
 				</div>
 				<p className="welcome-description">
-					For new Nuvio collections, visit <a href="https://www.kaptain.stream/" target="_blank" rel="noopener noreferrer">Kaptain's Collection</a>.
-					To save a copy of your collection, open Export &amp; Send in the workspace.
+					Development on Dingo has ended. To build a Nuvio collection, visit <a href="https://www.kaptain.stream/" target="_blank" rel="noopener noreferrer">Kaptain's Collection</a>.
 				</p>
 			</header>
 			{sendState?.dispatch.count ? <div className="welcome-send-status"><button className={sendAttentionLabel(sendState) ? "send-attention" : "send-history-entry"} type="button" data-action="open-nuvio-send-status" aria-haspopup="dialog" onClick={(event) => onOpenSendStatus(event, sendAttentionLabel(sendState) ? "send" : "export")} disabled={isBusy}>{sendAttentionLabel(sendState) ?? "Export & Send"}</button></div> : null}
