@@ -90,11 +90,12 @@ function renderedIds(markup) {
 test("production welcome uses collection-focused startup copy and retains literal file-picker terms", () => {
 	const markup = render(createController());
 	for (const text of [
-		"Development preview",
+		"Unreleased preview",
 		"Dingo",
 		"Collection Builder",
 		"Built for Nuvio collections",
-		"Create, import and organise Nuvio collections.",
+		'href="https://www.kaptain.stream/"',
+		"Development on Dingo has ended.",
 		"Start a new collection",
 		"Open a clean workspace and build your Nuvio collection.",
 		"Create new collection",
@@ -588,7 +589,7 @@ test("production keeps one module-scope controller and passes no test screen ove
 test("welcome/import production code stays local-only and browser-safe", () => {
 	const source = [
 		read("builder/src/ui/BuilderApp.jsx"),
-		read("builder/src/ui/BuilderWelcome.jsx"),
+		read("builder/src/ui/BuilderWelcome.jsx").replace('<a href="https://www.kaptain.stream/"', "<a"),
 		read("builder/src/ui/import-actions.js"),
 		read("builder/src/ui/welcome-action-coordinator.js"),
 	].join("\n");
@@ -636,7 +637,7 @@ test("branding metadata, README naming, and Pages markers are corrected narrowly
 	assert.equal(readme.includes("## TMDB Collection Builder"), false);
 	assert.equal(readme.includes("## Nuvio Collection Builder"), false);
 	assert.equal(readme.includes("development placeholder"), false);
-	assert.ok(readme.includes("development-preview welcome and collection-building interface"));
+	assert.ok(readme.includes("never shared with the community"));
 	const validator = read("scripts/validate-pages-site.mjs");
 	assert.ok(validator.includes('builderJavaScript.includes("Dingo\'s Collection Builder")'));
 	assert.ok(validator.includes('builderJavaScript.includes("data-builder-welcome")'));

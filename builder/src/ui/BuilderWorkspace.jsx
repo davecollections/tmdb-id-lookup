@@ -2644,7 +2644,7 @@ export function BuilderWorkspace({
 					<div className="brand-lockup">
 						<img className="builder-mark" src={builderMark} alt="" width="56" height="56" />
 						<div>
-							<p className="preview-label">Development preview</p>
+							<p className="preview-label">Unreleased preview</p>
 							<h1 ref={workspaceHeadingRef} className="builder-product-title" tabIndex={-1}>
 								<span>Dingo's</span>
 								<span>Collection Builder</span>

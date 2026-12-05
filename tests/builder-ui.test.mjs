@@ -102,7 +102,7 @@ test("empty shell renders the product header, navigation, and start action", () 
 		"Dingo",
 		"Collection Builder",
 		"Built for Nuvio collections",
-		"Development preview",
+		"Unreleased preview",
 		"Back to builder home",
 		"Start your first collection",
 		"New collection",
@@ -676,6 +676,7 @@ test("production UI keeps local Builder assets and approved links while excludin
 	assert.deepEqual([...new Set([...source.matchAll(/https?:\/\/[^\s"'<>)}]+/g)].map((match) => match[0]))].sort(), [
 		"https://www.themoviedb.org/",
 		"https://www.justwatch.com/",
+		"https://www.kaptain.stream/",
 		"https://github.com/davecollections",
 		"https://github.com/davecollections/tmdb-id-lookup/issues/new/choose",
 		"https://nuvio.tv/",
