@@ -3096,6 +3096,8 @@ test("mounted Streaming New Collection disambiguates duplicate titles and routes
 	const requiredWidths = [360, 384, 393, 402, 412, 899, 900, 901, 1280];
 	assert.deepEqual(mountedResults.streamingHierarchyWidths.map((result) => result.width), requiredWidths);
 	for (const result of mountedResults.streamingHierarchyWidths) {
+		const [auName, usName] = result.regionNames;
+		const regionSummary = `Regions${auName} (AU), ${usName} (US)`;
 		assert.deepEqual(result.providerIds, [2, 444], `${result.width}px live Apple TV and Dekkoo identities`);
 		assert.deepEqual(result.providerNames, ["Apple TV Store", "Dekkoo"], `${result.width}px live provider names`);
 		assert.deepEqual(result.regionFocus, {
@@ -3136,7 +3138,7 @@ test("mounted Streaming New Collection disambiguates duplicate titles and routes
 			popularDefault: true,
 			groupedDefault: true,
 			groupingChoices: ["group-by-service", "separate-by-region"],
-      runSummary: "RegionsAustralia (AU), United States of America (US)MediaMovies + Series",
+			runSummary: regionSummary + "MediaMovies + Series",
 			requestsBeforeExplicitPreview: 0,
 		}, `${result.width}px shared Configure contract`);
 		assert.equal(result.review.focusEntered, true, `${result.width}px Review focus`);
@@ -3196,7 +3198,7 @@ test("mounted Streaming New Collection disambiguates duplicate titles and routes
 		}, `${result.width}px existing destination naming boundary`);
 		assert.equal(result.review.newCollectionDraftsRestored, true, `${result.width}px New Collection drafts restored after switching back`);
 		assert.deepEqual(result.review.planTotals, [1, 1, 6], `${result.width}px actual one existing, one new, six-source delta`);
-		assert.match(result.review.runSummary, /RegionsAustralia \(AU\), United States of America \(US\)/, `${result.width}px Review Regions`);
+		assert.ok(result.review.runSummary.includes(regionSummary), `${result.width}px Review Regions`);
 		assert.match(result.review.runSummary, /MediaMovies \+ Series/, `${result.width}px Review Media`);
 		assert.match(result.review.runSummary, /ServicesApple TV Store, Dekkoo/, `${result.width}px Review Services`);
 		assert.match(result.review.runSummary, /SelectedPopular/, `${result.width}px Review selected sources`);
@@ -3522,7 +3524,7 @@ test("mounted ordinary Add Source Preview reaches exact live parity for six newl
 		assert.equal(new URLSearchParams(families.network.requests[0].split("?")[1]).get("with_networks"), "2");
 
 		assert.deepEqual(families.streaming.selectorGroups, [
-			{ label: "Region", options: ["Australia", "United States of America"], selected: "Australia" },
+			{ label: "Region", options: families.streaming.regionNames, selected: families.streaming.regionNames[0] },
 			{ label: "Media", options: ["Movies", "Series"], selected: "Movies" },
 		]);
 		assert.deepEqual([families.streaming.requestCountBeforeOpen, families.streaming.requestCountAfterInitial, families.streaming.switched.requestCount, families.streaming.requestCountFinal], [0, 1, 2, 2]);

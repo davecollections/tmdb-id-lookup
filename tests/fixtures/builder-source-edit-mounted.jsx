@@ -3377,6 +3377,16 @@ async function runGenreLivePreviewScenario() {
 	}
 }
 
+async function liveStreamingRegionNames() {
+	const catalogue = await liveStreamingCatalogueProvider.loadCatalogue();
+	if (!catalogue.ok) throw new Error(catalogue.error.message);
+	return ["AU", "US"].map((code) => {
+		const region = catalogue.data.regions.find((entry) => entry.code === code);
+		if (!region) throw new Error(`Live TMDB streaming catalogue is missing region ${code}.`);
+		return region.name;
+	});
+}
+
 async function runStreamingHierarchyScenario(runLivePreview = false) {
 	const providerIds = [2, 444];
 	const requests = [];
@@ -3757,6 +3767,7 @@ async function runStreamingHierarchyScenario(runLivePreview = false) {
 			width: window.innerWidth,
 			providerIds,
 			providerNames,
+			regionNames: await liveStreamingRegionNames(),
 			regionFocus,
 			providerFocus,
 			regionSelectionVisual,
@@ -6088,8 +6099,9 @@ async function runAddSourceLivePreviewParityScenario() {
 				await clickAndSettle(providerResult);
 				const trigger = await waitForMountedCondition(() => document.querySelector('[data-action="preview-add-streaming"]:not(:disabled)'), { label: "Streaming Add Preview action" });
 				const dialog = requiredElement(document.querySelector(".streaming-source-dialog"), "Streaming Add dialog");
-				const evidence = await ordinaryAddPreviewEvidence({ dialog, trigger, requests, selectorLabel: "United States of America" });
-				return { ...evidence, requests, noMutation: serializedValue(controller) === serializedBefore, applyCalls: getApplyCalls() };
+				const regionNames = await liveStreamingRegionNames();
+				const evidence = await ordinaryAddPreviewEvidence({ dialog, trigger, requests, selectorLabel: regionNames[1] });
+				return { ...evidence, regionNames, requests, noMutation: serializedValue(controller) === serializedBefore, applyCalls: getApplyCalls() };
 			},
 		);
 	}
